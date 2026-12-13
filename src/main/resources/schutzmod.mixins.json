@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "de.schutzmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "InteractionManagerMixin",
+    "HandledScreenMixin",
+    "HandledScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
